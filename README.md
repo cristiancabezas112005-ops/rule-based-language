@@ -32,7 +32,7 @@ The system performs:
 The project was developed and tested using:
 
 - Operating System: Windows 10/11
-- Programming Language: Python 3.12.3
+- Programming Language: Python 3.14.4
 - Code Editor: Visual Studio Code
 - External parsing libraries: None
 - Parser generators: None
