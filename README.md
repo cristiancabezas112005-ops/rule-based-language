@@ -23,7 +23,8 @@ The system performs:
 
 ## Group Members
 
-- Cristian David Cabezas Jiménez 
+- Cristian David Cabezas Jiménez
+- Sebastian Agudelo
 
 ---
 
